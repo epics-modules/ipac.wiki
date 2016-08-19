@@ -35,21 +35,21 @@ relevent 'IPAC Version' link below:
 
 | IPAC Version | EPICS Base Version |
 | ------------ | ------------------ |
-| [Version 2.14](../../releases/tag/2.14) | 3.14.12 or later |
-| [Version 2.13](../../releases/tag/2.13) | 3.14.9 or later |
-| [Version 2.12](../../releases/tag/2.12) | 3.14.9 or later |
-| [Version 2.11](../../releases/tag/2.11) | 3.14.9 or later |
-| [Version 2.10](../../releases/tag/2.10) | 3.14.9 or later |
-| [Version 2.9](../../releases/tag/2.9) | 3.14.9 or later |
-| [Version 2.8](../../releases/tag/2.8) | 3.14.3 through 3.14.8.2 |
-| [Version 2.7a](../../releases/tag/2.7a) | 3.14.3 through 3.14.8.2 |
-| [Version 2.6](../../releases/tag/2.6) | 3.14.3 through 3.14.8.2 |
-| [Version 2.5](../../releases/tag/2.5) | 3.14.2 |
-| [Version 2.4](../../releases/tag/2.4) | 3.13.x |
-| [Version 2.3](../../releases/tag/2.3) | 3.13.x |
-| [Version 2.2](../../releases/tag/2.2) | 3.13.x |
-| [Version 2.1](../../releases/tag/2.1) | 3.13.x |
-| [Version 2.0](../../releases/tag/2.0) | 3.13.x |
+| [Version 2.14](../releases/tag/2.14) | 3.14.12 or later |
+| [Version 2.13](../releases/tag/2.13) | 3.14.9 or later |
+| [Version 2.12](../releases/tag/2.12) | 3.14.9 or later |
+| [Version 2.11](../releases/tag/2.11) | 3.14.9 or later |
+| [Version 2.10](../releases/tag/2.10) | 3.14.9 or later |
+| [Version 2.9](../releases/tag/2.9) | 3.14.9 or later |
+| [Version 2.8](../releases/tag/2.8) | 3.14.3 through 3.14.8.2 |
+| [Version 2.7a](../releases/tag/2.7a) | 3.14.3 through 3.14.8.2 |
+| [Version 2.6](../releases/tag/2.6) | 3.14.3 through 3.14.8.2 |
+| [Version 2.5](../releases/tag/2.5) | 3.14.2 |
+| [Version 2.4](../releases/tag/2.4) | 3.13.x |
+| [Version 2.3](../releases/tag/2.3) | 3.13.x |
+| [Version 2.2](../releases/tag/2.2) | 3.13.x |
+| [Version 2.1](../releases/tag/2.1) | 3.13.x |
+| [Version 2.0](../releases/tag/2.0) | 3.13.x |
 
 
 
