@@ -8,7 +8,7 @@ other versions of Base, see [here (3.13.0 - 3.13.1)](install-0),
 1. Edit the \<ioctop\> application's `config/RELEASE` file and add the line
 
     ``` makefile
-    IPAC=''/path/to/ipac/version''
+    IPAC=/path/to/ipac/version
     ```
 
 2. In the application source directory where the base object files are linked
