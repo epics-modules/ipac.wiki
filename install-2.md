@@ -5,7 +5,7 @@ These instructions apply when building IOC applications against EPICS Base versi
 1. Edit the \<ioctop\> application's `configure/RELEASE` file and add the line
 
     ``` makefile
-    IPAC=''/path/to/ipac/version''
+    IPAC=/path/to/ipac/version
     ```
 
 2. In the application source directory where the object files are linked
