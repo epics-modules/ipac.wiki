@@ -35,8 +35,7 @@ Software is included to control the following hardware:
 * [GE Fanuc Embedded Systems](http://www.gefanucembedded.com/) (was GreenSpring, then SBS)
     [IP-OCTAL-232 serial interface module](http://www.gefanucembedded.com/products/141)
     (_not_ the newer IP-OctalPlus-232)
-* [Acromag](http://www.acromag.com/) [IP520 Octal RS232 Serial Communication IP module](https://www.acromag.com/catalog/393/embedded-io-processors/industry-pack-io-products/serial-communication/ip500-series/ip520)
-    (the companion 422/485 IP521 board is not yet supported).
+* [Acromag](http://www.acromag.com/) [IP520 and IP521 Octal RS232 Serial Communication IP module](https://www.acromag.com/catalog/393/embedded-io-processors/industry-pack-io-products/serial-communication/ip500-series/ip520).
 
 Other module and carrier drivers are also available that use drvIpac, see the
 EPICS [Hardware Support Database](http://www.aps.anl.gov/epics/modules/bus.php)
@@ -50,6 +49,7 @@ relevent 'IPAC Version' link below:
 
 | IPAC Version | EPICS Base Version |
 | ------------ | ------------------ |
+| [Version 2.15](../releases/tag/2.15) | 3.14.12 or later |
 | [Version 2.14](../releases/tag/2.14) | 3.14.12 or later |
 | [Version 2.13](../releases/tag/2.13) | 3.14.9 or later |
 | [Version 2.12](../releases/tag/2.12) | 3.14.9 or later |
